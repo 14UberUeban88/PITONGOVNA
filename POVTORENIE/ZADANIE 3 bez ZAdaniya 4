@@ -57,3 +57,75 @@ print("\n--- SVYACHENNYI BOY ---")
 warrior.take_damage(mage.attack_power())
 #войн пиздит мага
 mage.take_damage(warrior.attack_power())
+
+from abc import ABC, abstractmethod
+
+
+class DesignService(ABC):
+
+    def __init__(self, name):
+        self.name = name
+
+    @abstractmethod
+    def calculate_price(self):
+        pass
+
+    @staticmethod
+    def is_positive_integer(value):
+        if isinstance(value, bool):
+            return False
+        return isinstance(value, int) and value > 0
+
+
+class LogoService(DesignService):
+
+    def __init__(self, count):
+        if not DesignService.is_positive_integer(count):
+            raise ValueError("Неверное количество вариантов")
+        super().__init__("Логотип")
+        self.count = count
+
+    def calculate_price(self):
+        return self.count * 1500
+
+
+class LayoutService(DesignService):
+
+    def __init__(self, pages):
+        if not DesignService.is_positive_integer(pages):
+            raise ValueError("Неверное количество страниц")
+        super().__init__("Макет")
+        self.pages = pages
+
+    def calculate_price(self):
+        return self.pages * 500
+
+
+def total_cost(items):
+    res = 0
+    for item in items:
+        res += item.calculate_price()
+    return res
+
+
+services = [LogoService(2), LayoutService(6)]
+
+for s in services:
+    print(s.name, "-", s.calculate_price())
+
+print("Итого:", total_cost(services))
+
+print(DesignService.is_positive_integer(3))
+print(DesignService.is_positive_integer(0))
+print(DesignService.is_positive_integer(2.5))
+
+try:
+    LogoService(-1)
+except ValueError as e:
+    print("Ошибка:", e)
+
+try:
+    DesignService("Абстракция")
+except TypeError as e:
+    print("Ошибка:", e)
+
