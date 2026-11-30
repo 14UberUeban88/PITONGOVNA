@@ -1,0 +1,59 @@
+class Character:
+    def __init__(self,name, health):
+        self.name = name
+
+        if not isinstance(health, int) or health <= 0:
+            raise ValueError ("НАчальное здоровье долно быть положительным")
+        self._health = health 
+
+    def get_health(self):
+        return self._health
+
+    def take_damage(self, amount):
+
+        if not isinstance(amount, int) or amount < 0:
+            raise ValueError("Урон должен быть целым неотрицательным")
+
+        self._health = max(0, self._health - amount)
+
+        print(f"{self.name} получил {amount} урона. Текущее здоровье: {self._health}")
+
+    def attack_power(self):
+        return 0
+
+class Warrior(Character):
+
+    def __init__(self, name, health):
+        super().__init__(name, health)
+        print(f"Воин {self.name} родился со здоровьем {self._health}")
+
+    def attack_power(self):
+        return 20
+        
+
+class Mage(Character):
+
+    def __init__(self, name, health):
+        super().__init__(name, health)
+
+        print(f"Маг {self.name} родился со здоровьем {self._health}")
+
+    def attack_power(self):
+        return 30
+
+warrior = Warrior("DROCGILA", 100)
+mage = Mage("DEVSVENNIK", 80)
+heroes = [warrior, mage] # EDINYI SPISOK
+
+print("\n--- PROVERKA DIBILOW ---")
+for hero in heroes:
+    print(
+        f"{hero.name} (ZHIVCHIk Na: {hero.get_health()}) AYI BLYA BOLNA NA:"
+        f" {hero.attack_power()}" #OCHEN MNOGO MESTO ZANIMAET, POTOMU I PERENES
+    )
+
+print("\n--- SVYACHENNYI BOY ---")
+#маг бьот война
+warrior.take_damage(mage.attack_power())
+#войн пиздит мага
+mage.take_damage(warrior.attack_power())
