@@ -1,2 +1,105 @@
 Login: Admin
 Password: Admin
+
+Аннотация:
+
+https://top-academy.site/fc75oo22bjucv98i29x7q3ab3xn10daa/
+
+Основы ООП:
+
+https://top-academy.site/lzvzjtg5c7pylhukek8xicxqjmhuvtos/
+
+Magic-методы:
+
+https://top-academy.site/kmhyuhyh2q0pslrz0scgncgbqulflvgw/
+
+Статистические методы, методы класса, методы экземпляра:
+
+https://top-academy.site/jabgtgjfwrwjad5tur2top7tyhfoqieg/
+
+Наследование, инкапсуляция, полиморфизм, абстракция:
+
+https://top-academy.site/dgksvbuo5tqbt8vqfnw2qrj0r263pbl5/
+
+Рекурсия:
+
+https://top-academy.site/qko4ei4uhpuenzqfpt7ing6vvlfpvnpp/
+
+Коллекции:
+https://top-academy.site/wcywe6h3beecg2qnlivnefgtysbyz1mz/
+
+Создание менеджеров:
+
+https://top-academy.site/0omkkuumpp6arqktujbbbsaeskccgkfp/
+
+Логирование:
+
+https://top-academy.site/z3uvd3rokvdhbuqzckz0wawsfanrauye/
+
+Регулярные выражение:
+
+https://top-academy.site/2wwzzhfzsg3r0bg5nzjz7je5kwqfj6us/
+
+Регулярные выражение 2:
+
+https://top-academy.site/ivcxak9bio94bucxzplzb0oz9saanciq/
+
+Асинхронное программирование:
+
+https://top-academy.site/7hgn2bwnxl1rtoi20fmmide3aouxv4ew/
+
+Асинхронное программирование 2:
+
+https://top-academy.site/k7vyhnmhx2atrqqhesyq5xrstqrbjocf/
+
+Потоки:
+
+https://top-academy.site/krvaxader2il8baqullmda3t97w2xnsn/
+
+Процессы:
+
+https://top-academy.site/yhs9bdcirdkqrqpanbzdswcv6jdidrwn/
+
+SQL:
+
+https://quizlet.com/ru/1011861843/%D0%B2%D0%B2%D0%B5%D0%B4%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2-sql-flash-cards/?i=688d2e&x=1qqt
+
+Работа с вложенными запросами и CTE:
+
+https://top-academy.site/kiljx2kuqgiw2ynmdwmarcoknvehv0ty/
+
+SQLite:
+
+https://top-academy.site/y1azkkwehoxe5fcykqkahqvzeo0mg75i/
+
+ORM:
+
+https://top-academy.site/5d6pspj2pihdl8rdvx640nkbgdbzehep/
+
+Инкапсуляция и ORM:
+
+https://top-academy.site/innyiv56axgseurwiatqtol2j5zllcn0/
+
+Множественное наследование:
+
+https://top-academy.site/duzff3cd2wzi6lhmp4dsc475wkqm5vox/
+
+Полиморфизм и использование декораторов в разработке ORM:
+
+https://top-academy.site/eqfwdlh7oha3ncutislucgi9uj85zwvy/
+
+Введение в работу с API:
+
+https://top-academy.site/sbbjyglt2wqymcjg4hvmetvlval6k8an/
+
+Библиотека requests:
+
+https://top-academy.site/cr9955lzil5fc2pvfcsr6vwicgir2zw0/
+
+Погода:
+
+https://api.open-meteo.com/v1/forecast
+
+Парсинг:
+
+https://top-academy.site/thhzsxcc40dvf1ve1cr9cnmspqpja2q1/
